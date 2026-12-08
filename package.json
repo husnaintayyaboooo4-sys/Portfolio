@@ -1,0 +1,8 @@
+{
+  "name": "husnain-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio website of Husnain Tayyab - Web Developer",
+  "scripts": {
+    "start": "npx --yes serve . -l 3000"
+  }
+}
